@@ -43,7 +43,9 @@ const allowed_rarities = [
   'Special Illustration Rare',
   'Black White Rare',
   'Foil Energy',
-  'Reverse Holofoil'
+  'Reverse Holofoil',
+  'Futuristic Rare',
+  'RGB Rare'
 ]
 
 type CardSet = {
